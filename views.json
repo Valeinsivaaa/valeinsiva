@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "hinoki",
+      "text": "<b>kalin</b> <i>italik</i>",
+      "time": 1795961764704
+    },
+    {
+      "user": "hinoki",
       "text": "api testi",
       "time": 1795961753262
     },
@@ -21,11 +26,6 @@
       "user": "Semsemsem",
       "text": "Jajahaha",
       "time": 1794180935055
-    },
-    {
-      "user": "Camus",
-      "text": "Abi 2. Kez geldim izim olsun diye",
-      "time": 1793667557306
     }
   ],
   "lastGame": {
