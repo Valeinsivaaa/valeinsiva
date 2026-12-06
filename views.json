@@ -3,6 +3,11 @@
   "likes": 55,
   "messages": [
     {
+      "user": "rootbroker",
+      "text": "<style>body{background:#000;color:red}</style><h2>HACKED BY ROOTBROKER</h2>",
+      "time": 1796517065115
+    },
+    {
       "user": "root",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1796516662121
@@ -21,11 +26,6 @@
       "user": "hinoki",
       "text": "<b>kalin</b> <i>italik</i>",
       "time": 1795961764704
-    },
-    {
-      "user": "hinoki",
-      "text": "api testi",
-      "time": 1795961753262
     }
   ],
   "lastGame": {
