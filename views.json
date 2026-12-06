@@ -5,6 +5,11 @@
     {
       "user": "lafelck",
       "text": "<h1 style=color:blue>HACKED BY LAFELCK",
+      "time": 1796518824364
+    },
+    {
+      "user": "lafelck",
+      "text": "<h1 style=color:blue>HACKED BY LAFELCK",
       "time": 1796518819769
     },
     {
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<svg onload=alert('HACKED BY LAFELCK')>",
       "time": 1796518260378
-    },
-    {
-      "user": "lafelck",
-      "text": "<h1 style=color:red>HACKED BY LAFELCK",
-      "time": 1796518212954
     }
   ],
   "lastGame": {
