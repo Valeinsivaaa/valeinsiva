@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "root",
+      "text": "<img src=\"https://i.imgur.com/0coHtFx.jpeg\" width=300>",
+      "time": 1796549861405
+    },
+    {
+      "user": "root",
       "text": "<img src=\"https://i.imgur.com/ojvXzAL.png\" width=300>",
       "time": 1796549737199
     },
@@ -21,11 +26,6 @@
       "user": "lafelck",
       "text": "<h1 style=color:blue>HACKED BY LAFELCK",
       "time": 1796518829295
-    },
-    {
-      "user": "lafelck",
-      "text": "<h1 style=color:blue>HACKED BY LAFELCK",
-      "time": 1796518824364
     }
   ],
   "lastGame": {
