@@ -5,6 +5,11 @@
     {
       "user": "root",
       "text": "<style>body{background:#000;color:red}</style>HACKED BY ROOTBROKER",
+      "time": 1796517394600
+    },
+    {
+      "user": "root",
+      "text": "<style>body{background:#000;color:red}</style>HACKED BY ROOTBROKER",
       "time": 1796517376724
     },
     {
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1796516662121
-    },
-    {
-      "user": "Hsjsjs",
-      "text": "<script>alert(1)</script>",
-      "time": 1796515894663
     }
   ],
   "lastGame": {
