@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "root",
+      "text": "<img src=x onerror=alert(1)>",
+      "time": 1796518554512
+    },
+    {
+      "user": "root",
       "text": "<svg onload=alert('HACKED BY LAFELCK')>",
       "time": 1796518260378
     },
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<img src=x onerror=alert(\"HACKED BY LAFELCK\")>",
       "time": 1796518104595
-    },
-    {
-      "user": "root",
-      "text": "mentality.cloud best offshore",
-      "time": 1796517549438
     }
   ],
   "lastGame": {
