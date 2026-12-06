@@ -3,6 +3,11 @@
   "likes": 55,
   "messages": [
     {
+      "user": "root",
+      "text": "<body bgcolor=black text=red>HACKED BY ROOTBROKER</body>",
+      "time": 1796517220547
+    },
+    {
       "user": "rootbroker",
       "text": "<style>body{background:#000;color:red}</style><h2>HACKED BY ROOTBROKER</h2>",
       "time": 1796517065115
@@ -21,11 +26,6 @@
       "user": "allxhuorder ",
       "text": "Tanrının oğluyum ",
       "time": 1796123575076
-    },
-    {
-      "user": "hinoki",
-      "text": "<b>kalin</b> <i>italik</i>",
-      "time": 1795961764704
     }
   ],
   "lastGame": {
