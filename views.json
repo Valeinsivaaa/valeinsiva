@@ -3,6 +3,11 @@
   "likes": 55,
   "messages": [
     {
+      "user": "lafelck",
+      "text": "<h1 style=color:blue>HACKED BY LAFELCK",
+      "time": 1796518813206
+    },
+    {
       "user": "root",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1796518554512
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<h1 style=color:red>HACKED BY LAFELCK",
       "time": 1796518177013
-    },
-    {
-      "user": "root",
-      "text": "<img src=x onerror=alert(\"HACKED BY LAFELCK\")>",
-      "time": 1796518104595
     }
   ],
   "lastGame": {
