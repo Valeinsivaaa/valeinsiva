@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "root",
+      "text": "<h1 style=position:fixed;inset:0;background:#000;color:red>LAFELCK</h1>",
+      "time": 1797709241456
+    },
+    {
+      "user": "root",
       "text": "<h1 style=position:fixed;inset:0;color:red>LAFELCK</h1>",
       "time": 1797709130793
     },
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<h1 style=color:red>HACKED BY LAFELCK",
       "time": 1797708584525
-    },
-    {
-      "user": "root",
-      "text": "<h1 style=color:red>HACKED BY LAFELCK",
-      "time": 1797708420054
     }
   ],
   "lastGame": {
