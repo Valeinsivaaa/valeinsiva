@@ -3,6 +3,11 @@
   "likes": 58,
   "messages": [
     {
+      "user": "Hack",
+      "text": "document.title = \"HACKED\";\ndocument.body.style.background = \"black\";\ndocument.bo",
+      "time": 1797708839653
+    },
+    {
       "user": "root",
       "text": "<h1 style=color:red>HACKED BY LAFELCK",
       "time": 1797708584525
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<h1 style=color:red>HACKED BY LAFELCK",
       "time": 1797708342203
-    },
-    {
-      "user": "root",
-      "text": "<h1 style=color:red>HACKED BY LAFELCK",
-      "time": 1797708335510
     }
   ],
   "lastGame": {
