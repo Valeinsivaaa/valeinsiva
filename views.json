@@ -4,21 +4,6 @@
   "messages": [
     {
       "user": "sc",
-      "text": "s2b' AND '1'='1",
-      "time": 1797784946334
-    },
-    {
-      "user": "sc",
-      "text": "s1q'",
-      "time": 1797784944533
-    },
-    {
-      "user": "sc",
-      "text": "scb2",
-      "time": 1797784944232
-    },
-    {
-      "user": "sc",
       "text": "scb1",
       "time": 1797784943925
     },
@@ -26,6 +11,21 @@
       "user": "sc",
       "text": "scb0",
       "time": 1797784943623
+    },
+    {
+      "user": "sqli",
+      "text": "t2' AND 1=1-- -",
+      "time": 1797784646133
+    },
+    {
+      "user": "sqli",
+      "text": "' OR '1'='1",
+      "time": 1797784594507
+    },
+    {
+      "user": "sqli",
+      "text": "t1' AND 1=2-- -",
+      "time": 1797784592507
     }
   ],
   "lastGame": {
