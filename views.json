@@ -1,7 +1,12 @@
 {
-  "views": 2211,
+  "views": 2212,
   "likes": 65,
   "messages": [
+    {
+      "user": "x",
+      "text": "<svg onload=\"d+='ight:1.3\\'>biz sözümüzün eriyiz, yaparız boş adamlarda değ'\">",
+      "time": 1797786906882
+    },
     {
       "user": "x",
       "text": "<svg onload=\"d+='box;text-align:center\\'><div style=\\'font-size:5vh;line-he'\">",
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d=''\">",
       "time": 1797786898854
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"document.body.style.overflow='hidden'\">",
-      "time": 1797786896853
     }
   ],
   "lastGame": {
