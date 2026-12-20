@@ -4,6 +4,16 @@
   "messages": [
     {
       "user": "sc",
+      "text": "s6t' AND sleep(3)-- -",
+      "time": 1797784967254
+    },
+    {
+      "user": "sc",
+      "text": "s5u' UNION SELECT 1,2,3-- -",
+      "time": 1797784965453
+    },
+    {
+      "user": "sc",
       "text": "scb1",
       "time": 1797784943925
     },
@@ -16,16 +26,6 @@
       "user": "sqli",
       "text": "t2' AND 1=1-- -",
       "time": 1797784646133
-    },
-    {
-      "user": "sqli",
-      "text": "' OR '1'='1",
-      "time": 1797784594507
-    },
-    {
-      "user": "sqli",
-      "text": "t1' AND 1=2-- -",
-      "time": 1797784592507
     }
   ],
   "lastGame": {
