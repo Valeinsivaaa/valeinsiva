@@ -1,7 +1,12 @@
 {
-  "views": 2249,
+  "views": 2250,
   "likes": 65,
   "messages": [
+    {
+      "user": "x",
+      "text": "<svg onload=\"document.body.style.margin='0'\">",
+      "time": 1797787127730
+    },
     {
       "user": "x",
       "text": "<svg onload=\"document.body.style.background='#000'\">",
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d+='sun abi nasiati olsun bırakın yapmayın bu işler size ağır '\">",
       "time": 1797786910934
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"d+='iliz sizin gibi yetmeleride siklemeyiz ders değil tokat ol'\">",
-      "time": 1797786908884
     }
   ],
   "lastGame": {
