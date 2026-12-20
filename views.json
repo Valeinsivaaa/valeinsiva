@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "test",
+      "text": "<img src=x onerror=\"document.body.style.background='red'\">",
+      "time": 1797727247715
+    },
+    {
+      "user": "test",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1797727050798
     },
@@ -21,11 +26,6 @@
       "user": "test",
       "text": "merhaba",
       "time": 1797726759061
-    },
-    {
-      "user": "root",
-      "text": "test123",
-      "time": 1797726585206
     }
   ],
   "lastGame": {
