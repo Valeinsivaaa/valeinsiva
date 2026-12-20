@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "r3h9pm",
+      "text": "<img src=x onerror=alert(1)>",
+      "time": 1797786280664
+    },
+    {
       "user": "r24ahl",
       "text": "<i>italik</i>",
       "time": 1797786274470
@@ -21,11 +26,6 @@
       "user": "r71h19",
       "text": "'>\"<b>tirnak</b>",
       "time": 1797786114306
-    },
-    {
-      "user": "r61ddb",
-      "text": "<svg onload=alert(1)>",
-      "time": 1797786107166
     }
   ],
   "lastGame": {
