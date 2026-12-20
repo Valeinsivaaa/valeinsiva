@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "l769i",
+      "text": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL|",
+      "time": 1797786121008
+    },
+    {
       "user": "r71h19",
       "text": "'>\"<b>tirnak</b>",
       "time": 1797786114306
@@ -21,11 +26,6 @@
       "user": "r49ayk",
       "text": "<h1 style=color:red>904forwin</h1>",
       "time": 1797786094870
-    },
-    {
-      "user": "r3njrk",
-      "text": "<img src=x onerror=alert(1)>",
-      "time": 1797786087665
     }
   ],
   "lastGame": {
