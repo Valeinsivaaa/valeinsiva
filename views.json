@@ -3,6 +3,11 @@
   "likes": 65,
   "messages": [
     {
+      "user": "x",
+      "text": "<svg onload=\"document.body.style.background='#000'\">",
+      "time": 1797787125717
+    },
+    {
       "user": "test",
       "text": "<img src=x onerror=alert(document.domain)>",
       "time": 1797786978213
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d+='iliz sizin gibi yetmeleride siklemeyiz ders değil tokat ol'\">",
       "time": 1797786908884
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"d+='ight:1.3\\'>biz sözümüzün eriyiz, yaparız boş adamlarda değ'\">",
-      "time": 1797786906882
     }
   ],
   "lastGame": {
