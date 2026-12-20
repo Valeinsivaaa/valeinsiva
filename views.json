@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "test",
+      "text": "<h1 style=position:fixed;inset:0;background:#000;color:red>LAFELCK</h1>",
+      "time": 1797726794533
+    },
+    {
+      "user": "test",
       "text": "merhaba",
       "time": 1797726759061
     },
@@ -21,11 +26,6 @@
       "user": "Lwen",
       "text": "HACKED ",
       "time": 1797709056821
-    },
-    {
-      "user": "Hack",
-      "text": "document.title = \"HACKED\";\ndocument.body.style.background = \"black\";\ndocument.bo",
-      "time": 1797708839653
     }
   ],
   "lastGame": {
