@@ -1,7 +1,12 @@
 {
-  "views": 1430,
+  "views": 1431,
   "likes": 58,
   "messages": [
+    {
+      "user": "guest_558",
+      "text": "<img src=x onerror=\"document.body.innerHTML='<center><h1>BY LAFELCK'\">",
+      "time": 1797729085918
+    },
     {
       "user": "guest_558",
       "text": "<img src=x onerror=\"document.bgColor='blue'\">",
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<svg onload=setInterval(\"document.bgColor=Date.now()%2?'red':'blue'\",50)>",
       "time": 1797728845790
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"setInterval('document.body.style.background=red',50)\">",
-      "time": 1797728815113
     }
   ],
   "lastGame": {
