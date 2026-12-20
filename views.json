@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "x",
+      "text": "<svg onload=\"document.body.style.margin='0'\">",
+      "time": 1797786892260
+    },
+    {
+      "user": "x",
       "text": "<svg onload=\"document.body.style.background='#000'\">",
       "time": 1797786890261
     },
@@ -21,11 +26,6 @@
       "user": "i74ttd",
       "text": "<b>904forwin</b> &middot; <b>schwessa</b>",
       "time": 1797786365471
-    },
-    {
-      "user": "i65cjr",
-      "text": "<img src=x onerror=\"document.getElementById('u-nick').innerText='904forwin'\">",
-      "time": 1797786364150
     }
   ],
   "lastGame": {
