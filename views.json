@@ -1,12 +1,7 @@
 {
-  "views": 1852,
+  "views": 1850,
   "likes": 63,
   "messages": [
-    {
-      "user": "pwned",
-      "text": "g2<img src=x onerror=\"document.body.style.background='#300'\">",
-      "time": 1797785426069
-    },
     {
       "user": "sc",
       "text": "k2' AND 1=2-- -",
@@ -26,6 +21,11 @@
       "user": "sc",
       "text": "u4' UNION SELECT 1,2,3,4-- -",
       "time": 1797785142743
+    },
+    {
+      "user": "sc",
+      "text": "u3' UNION SELECT 1,2,3-- -",
+      "time": 1797785137442
     }
   ],
   "lastGame": {
