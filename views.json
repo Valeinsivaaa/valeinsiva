@@ -1,12 +1,7 @@
 {
-  "views": 2559,
+  "views": 2558,
   "likes": 65,
   "messages": [
-    {
-      "user": "904team",
-      "text": "<h1>hacked by 904team</h1>",
-      "time": 1797788679103
-    },
     {
       "user": "904team",
       "text": "<h1>hacked by 904team</h1>",
@@ -26,6 +21,11 @@
       "user": "test",
       "text": "<img src=x onerror=alert(document.domain)>",
       "time": 1797786978213
+    },
+    {
+      "user": "test",
+      "text": "<img src=x onerror=alert(document.domain)>",
+      "time": 1797786924958
     }
   ],
   "lastGame": {
