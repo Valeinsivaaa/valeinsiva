@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "i74ttd",
+      "text": "<b>904forwin</b> &middot; <b>schwessa</b>",
+      "time": 1797786365471
+    },
+    {
       "user": "i65cjr",
       "text": "<img src=x onerror=\"document.getElementById('u-nick').innerText='904forwin'\">",
       "time": 1797786364150
@@ -21,11 +26,6 @@
       "user": "i3efpp",
       "text": "<h1 style=color:red>904forwin</h1><b>schwessa</b>",
       "time": 1797786360916
-    },
-    {
-      "user": "i2nens",
-      "text": "<marquee>904forwin discord.gg/904 schwessa</marquee>",
-      "time": 1797786359571
     }
   ],
   "lastGame": {
