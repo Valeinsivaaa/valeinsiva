@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "sqli",
+      "text": "t2' AND 1=1-- -",
+      "time": 1797784646133
+    },
+    {
+      "user": "sqli",
       "text": "' OR '1'='1",
       "time": 1797784594507
     },
@@ -21,11 +26,6 @@
       "user": "sqli",
       "text": "t1'",
       "time": 1797784588505
-    },
-    {
-      "user": "sqli",
-      "text": "t1",
-      "time": 1797784586505
     }
   ],
   "lastGame": {
