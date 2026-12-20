@@ -1,7 +1,12 @@
 {
-  "views": 1656,
+  "views": 1657,
   "likes": 63,
   "messages": [
+    {
+      "user": "sqli",
+      "text": "' OR '1'='1",
+      "time": 1797784594507
+    },
     {
       "user": "sqli",
       "text": "t1' AND 1=2-- -",
@@ -21,11 +26,6 @@
       "user": "sqli",
       "text": "t1",
       "time": 1797784586505
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='3vw';s.lineHeight='1.4'\">",
-      "time": 1797729649821
     }
   ],
   "lastGame": {
