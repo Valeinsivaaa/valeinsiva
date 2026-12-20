@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "guest_558",
+      "text": "<img src=x onerror=\"document.bgColor='#000'\">",
+      "time": 1797729589393
+    },
+    {
+      "user": "guest_558",
       "text": "<img src=x onerror=\"document.body.innerHTML+='<p>📡 @rootbroker</p>'\">",
       "time": 1797729506249
     },
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='12vw'\">",
       "time": 1797729504643
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"s=document.body.style;s.lineHeight='99vh'\">",
-      "time": 1797729504241
     }
   ],
   "lastGame": {
