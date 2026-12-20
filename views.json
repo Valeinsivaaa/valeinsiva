@@ -1,7 +1,12 @@
 {
-  "views": 2067,
+  "views": 2069,
   "likes": 63,
   "messages": [
+    {
+      "user": "r798te",
+      "text": "'>\"<b>tirnak</b>",
+      "time": 1797786339291
+    },
     {
       "user": "r6eo28",
       "text": "<svg onload=alert(1)>",
@@ -21,11 +26,6 @@
       "user": "r35r1p",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1797786333579
-    },
-    {
-      "user": "r2p2um",
-      "text": "<i>italik</i>",
-      "time": 1797786332358
     }
   ],
   "lastGame": {
