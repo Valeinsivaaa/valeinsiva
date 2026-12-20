@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "r5ngk3",
+      "text": "<script>document.title='x'</script>",
+      "time": 1797786101040
+    },
+    {
       "user": "r49ayk",
       "text": "<h1 style=color:red>904forwin</h1>",
       "time": 1797786094870
@@ -21,11 +26,6 @@
       "user": "r1xg4m",
       "text": "<b>kalin</b>",
       "time": 1797786073740
-    },
-    {
-      "user": "pwned",
-      "text": "g4<img src=x onerror=\"document.title='PWNED'\">",
-      "time": 1797785446442
     }
   ],
   "lastGame": {
