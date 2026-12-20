@@ -1,7 +1,12 @@
 {
-  "views": 2066,
+  "views": 2067,
   "likes": 63,
   "messages": [
+    {
+      "user": "r6eo28",
+      "text": "<svg onload=alert(1)>",
+      "time": 1797786337956
+    },
     {
       "user": "r5ynyf",
       "text": "<script>document.title='x'</script>",
@@ -21,11 +26,6 @@
       "user": "r2p2um",
       "text": "<i>italik</i>",
       "time": 1797786332358
-    },
-    {
-      "user": "r1rgs9",
-      "text": "<b>kalin</b>",
-      "time": 1797786330728
     }
   ],
   "lastGame": {
