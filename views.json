@@ -1,12 +1,7 @@
 {
-  "views": 1659,
+  "views": 1658,
   "likes": 63,
   "messages": [
-    {
-      "user": "sqli",
-      "text": "t1' UNION SELECT 1-- -",
-      "time": 1797784596508
-    },
     {
       "user": "sqli",
       "text": "' OR '1'='1",
@@ -26,6 +21,11 @@
       "user": "sqli",
       "text": "t1'",
       "time": 1797784588505
+    },
+    {
+      "user": "sqli",
+      "text": "t1",
+      "time": 1797784586505
     }
   ],
   "lastGame": {
