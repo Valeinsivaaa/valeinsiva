@@ -1,7 +1,12 @@
 {
-  "views": 2050,
+  "views": 2051,
   "likes": 63,
   "messages": [
+    {
+      "user": "r24ahl",
+      "text": "<i>italik</i>",
+      "time": 1797786274470
+    },
     {
       "user": "i1hh3m",
       "text": "<h1>904forwin schwessa</h1>",
@@ -21,11 +26,6 @@
       "user": "r61ddb",
       "text": "<svg onload=alert(1)>",
       "time": 1797786107166
-    },
-    {
-      "user": "r5ngk3",
-      "text": "<script>document.title='x'</script>",
-      "time": 1797786101040
     }
   ],
   "lastGame": {
