@@ -3,6 +3,11 @@
   "likes": 65,
   "messages": [
     {
+      "user": "test",
+      "text": "<img src=x onerror=alert(document.domain)>",
+      "time": 1797786924958
+    },
+    {
       "user": "x",
       "text": "<svg onload=\"d+='sun abi nasiati olsun bırakın yapmayın bu işler size ağır '\">",
       "time": 1797786910934
@@ -21,11 +26,6 @@
       "user": "x",
       "text": "<svg onload=\"d+='box;text-align:center\\'><div style=\\'font-size:5vh;line-he'\">",
       "time": 1797786904881
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"d+='mn;justify-content:center;padding:0 5vw;box-sizing:border-'\">",
-      "time": 1797786902879
     }
   ],
   "lastGame": {
