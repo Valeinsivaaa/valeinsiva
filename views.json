@@ -1,7 +1,12 @@
 {
-  "views": 2061,
+  "views": 2062,
   "likes": 63,
   "messages": [
+    {
+      "user": "r24tch",
+      "text": "<i>italik</i>",
+      "time": 1797786319991
+    },
     {
       "user": "r1mdl2",
       "text": "<b>kalin</b>",
@@ -21,11 +26,6 @@
       "user": "i1hh3m",
       "text": "<h1>904forwin schwessa</h1>",
       "time": 1797786154330
-    },
-    {
-      "user": "l769i",
-      "text": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL|",
-      "time": 1797786121008
     }
   ],
   "lastGame": {
