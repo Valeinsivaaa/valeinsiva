@@ -1,7 +1,12 @@
 {
-  "views": 1999,
+  "views": 2000,
   "likes": 63,
   "messages": [
+    {
+      "user": "r28yk5",
+      "text": "<i>italik</i>",
+      "time": 1797786080883
+    },
     {
       "user": "r1xg4m",
       "text": "<b>kalin</b>",
@@ -21,11 +26,6 @@
       "user": "sc",
       "text": "k1' AND 1=1-- -",
       "time": 1797785153347
-    },
-    {
-      "user": "sc",
-      "text": "u5' UNION SELECT 1,2,3,4,5-- -",
-      "time": 1797785148045
     }
   ],
   "lastGame": {
