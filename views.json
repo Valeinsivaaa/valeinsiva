@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "r61ddb",
+      "text": "<svg onload=alert(1)>",
+      "time": 1797786107166
+    },
+    {
       "user": "r5ngk3",
       "text": "<script>document.title='x'</script>",
       "time": 1797786101040
@@ -21,11 +26,6 @@
       "user": "r28yk5",
       "text": "<i>italik</i>",
       "time": 1797786080883
-    },
-    {
-      "user": "r1xg4m",
-      "text": "<b>kalin</b>",
-      "time": 1797786073740
     }
   ],
   "lastGame": {
