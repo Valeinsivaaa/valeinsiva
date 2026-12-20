@@ -3,6 +3,11 @@
   "likes": 63,
   "messages": [
     {
+      "user": "p0y93b",
+      "text": "<svg onload=\"d=''\">",
+      "time": 1797786456186
+    },
+    {
       "user": "i74ttd",
       "text": "<b>904forwin</b> &middot; <b>schwessa</b>",
       "time": 1797786365471
@@ -21,11 +26,6 @@
       "user": "i4q4kb",
       "text": "<img src=x onerror=document.title='904forwin'>",
       "time": 1797786361788
-    },
-    {
-      "user": "i3efpp",
-      "text": "<h1 style=color:red>904forwin</h1><b>schwessa</b>",
-      "time": 1797786360916
     }
   ],
   "lastGame": {
