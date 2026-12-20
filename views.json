@@ -1,7 +1,12 @@
 {
-  "views": 2005,
+  "views": 2006,
   "likes": 63,
   "messages": [
+    {
+      "user": "r49ayk",
+      "text": "<h1 style=color:red>904forwin</h1>",
+      "time": 1797786094870
+    },
     {
       "user": "r3njrk",
       "text": "<img src=x onerror=alert(1)>",
@@ -21,11 +26,6 @@
       "user": "pwned",
       "text": "g4<img src=x onerror=\"document.title='PWNED'\">",
       "time": 1797785446442
-    },
-    {
-      "user": "sc",
-      "text": "k2' AND 1=2-- -",
-      "time": 1797785158663
     }
   ],
   "lastGame": {
