@@ -3,6 +3,11 @@
   "likes": 58,
   "messages": [
     {
+      "user": "guest_558",
+      "text": "<img src=x onerror=alert(1)>",
+      "time": 1797728662126
+    },
+    {
       "user": "test",
       "text": "<img src=x onerror=\"setInterval(()=>document.body.style.background='red',500)\">",
       "time": 1797728383556
@@ -21,11 +26,6 @@
       "user": "test",
       "text": "<img src=x onerror=\"document.body.style.background='#000'\">",
       "time": 1797727553928
-    },
-    {
-      "user": "test",
-      "text": "<img src=x onerror=\"document.body.style.background='#000'\">",
-      "time": 1797727506686
     }
   ],
   "lastGame": {
