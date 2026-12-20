@@ -5,6 +5,11 @@
     {
       "user": "test",
       "text": "<img src=x onerror=\"document.body.style.background='#000'\">",
+      "time": 1797727553928
+    },
+    {
+      "user": "test",
+      "text": "<img src=x onerror=\"document.body.style.background='#000'\">",
       "time": 1797727506686
     },
     {
@@ -21,11 +26,6 @@
       "user": "test",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1797727050798
-    },
-    {
-      "user": "test",
-      "text": "<img src=x>",
-      "time": 1797727008929
     }
   ],
   "lastGame": {
