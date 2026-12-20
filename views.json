@@ -3,6 +3,11 @@
   "likes": 65,
   "messages": [
     {
+      "user": "x",
+      "text": "<svg onload=\"document.body.style.background='#000'\">",
+      "time": 1797786890261
+    },
+    {
       "user": "p0ykqa",
       "text": "<svg onload=\"d=''\">",
       "time": 1797786498265
@@ -21,11 +26,6 @@
       "user": "i65cjr",
       "text": "<img src=x onerror=\"document.getElementById('u-nick').innerText='904forwin'\">",
       "time": 1797786364150
-    },
-    {
-      "user": "i5zcdt",
-      "text": "<a href=https://discord.gg/904>904forwin schwessa</a>",
-      "time": 1797786363055
     }
   ],
   "lastGame": {
