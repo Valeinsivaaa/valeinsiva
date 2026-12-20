@@ -1,22 +1,7 @@
 {
-  "views": 1747,
+  "views": 1746,
   "likes": 63,
   "messages": [
-    {
-      "user": "sc",
-      "text": "s9o' OR '1'='1",
-      "time": 1797784972659
-    },
-    {
-      "user": "sc",
-      "text": "s8n AND 1=1-- -",
-      "time": 1797784970857
-    },
-    {
-      "user": "sc",
-      "text": "s7t';SELECT pg_sleep(3)-- -",
-      "time": 1797784969056
-    },
     {
       "user": "sc",
       "text": "s6t' AND sleep(3)-- -",
@@ -26,6 +11,21 @@
       "user": "sc",
       "text": "s5u' UNION SELECT 1,2,3-- -",
       "time": 1797784965453
+    },
+    {
+      "user": "sc",
+      "text": "scb1",
+      "time": 1797784943925
+    },
+    {
+      "user": "sc",
+      "text": "scb0",
+      "time": 1797784943623
+    },
+    {
+      "user": "sqli",
+      "text": "t2' AND 1=1-- -",
+      "time": 1797784646133
     }
   ],
   "lastGame": {
