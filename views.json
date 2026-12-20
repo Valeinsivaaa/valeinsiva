@@ -4,6 +4,16 @@
   "messages": [
     {
       "user": "sc",
+      "text": "s8n AND 1=1-- -",
+      "time": 1797784970857
+    },
+    {
+      "user": "sc",
+      "text": "s7t';SELECT pg_sleep(3)-- -",
+      "time": 1797784969056
+    },
+    {
+      "user": "sc",
       "text": "s6t' AND sleep(3)-- -",
       "time": 1797784967254
     },
@@ -16,16 +26,6 @@
       "user": "sc",
       "text": "scb1",
       "time": 1797784943925
-    },
-    {
-      "user": "sc",
-      "text": "scb0",
-      "time": 1797784943623
-    },
-    {
-      "user": "sqli",
-      "text": "t2' AND 1=1-- -",
-      "time": 1797784646133
     }
   ],
   "lastGame": {
