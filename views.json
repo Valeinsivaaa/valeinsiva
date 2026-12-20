@@ -4,6 +4,16 @@
   "messages": [
     {
       "user": "x",
+      "text": "<svg onload=\"d+='mn;justify-content:center;padding:0 5vw;box-sizing:border-'\">",
+      "time": 1797786902879
+    },
+    {
+      "user": "x",
+      "text": "<svg onload=\"d+='<div style=\\'height:100vh;display:flex;flex-direction:colu'\">",
+      "time": 1797786900857
+    },
+    {
+      "user": "x",
       "text": "<svg onload=\"d=''\">",
       "time": 1797786898854
     },
@@ -16,16 +26,6 @@
       "user": "p0ykqa",
       "text": "<svg onload=\"d=''\">",
       "time": 1797786498265
-    },
-    {
-      "user": "p0y93b",
-      "text": "<svg onload=\"d=''\">",
-      "time": 1797786456186
-    },
-    {
-      "user": "i74ttd",
-      "text": "<b>904forwin</b> &middot; <b>schwessa</b>",
-      "time": 1797786365471
     }
   ],
   "lastGame": {
