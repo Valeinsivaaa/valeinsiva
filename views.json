@@ -1,7 +1,12 @@
 {
-  "views": 2111,
+  "views": 2112,
   "likes": 63,
   "messages": [
+    {
+      "user": "p0ykqa",
+      "text": "<svg onload=\"d=''\">",
+      "time": 1797786498265
+    },
     {
       "user": "p0y93b",
       "text": "<svg onload=\"d=''\">",
@@ -21,11 +26,6 @@
       "user": "i5zcdt",
       "text": "<a href=https://discord.gg/904>904forwin schwessa</a>",
       "time": 1797786363055
-    },
-    {
-      "user": "i4q4kb",
-      "text": "<img src=x onerror=document.title='904forwin'>",
-      "time": 1797786361788
     }
   ],
   "lastGame": {
