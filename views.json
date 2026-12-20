@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "sqli",
+      "text": "t1' AND 1=2-- -",
+      "time": 1797784592507
+    },
+    {
+      "user": "sqli",
       "text": "t1' AND 1=1-- -",
       "time": 1797784590506
     },
@@ -21,11 +26,6 @@
       "user": "guest_558",
       "text": "<img src=x onerror=\"s=document.body.style;s.fontSize='3vw';s.lineHeight='1.4'\">",
       "time": 1797729649821
-    },
-    {
-      "user": "guest_558",
-      "text": "<img src=x onerror=\"document.body.innerText+='\\n/ rootbroker\\n📡 @rootbroker'\">",
-      "time": 1797729649422
     }
   ],
   "lastGame": {
