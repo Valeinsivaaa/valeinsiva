@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": ".",
+      "text": "document.body.innerHTML = \"<h1 style='color:red;text-align:center;font-size:50px",
+      "time": 1797814033072
+    },
+    {
+      "user": ".",
       "text": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>Grandlord Hacked</t",
       "time": 1797813665902
     },
@@ -21,11 +26,6 @@
       "user": ".",
       "text": "\"><script>alert('Hacked')</script>",
       "time": 1797811479294
-    },
-    {
-      "user": "904team",
-      "text": "<h1>hacked by 904team</h1>",
-      "time": 1797788570042
     }
   ],
   "lastGame": {
