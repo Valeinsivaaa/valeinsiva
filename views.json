@@ -3,6 +3,11 @@
   "likes": 69,
   "messages": [
     {
+      "user": "Xss",
+      "text": "<script>alert('x')</script>",
+      "time": 1797889735137
+    },
+    {
       "user": ".",
       "text": "document.body.innerHTML = \"<h1 style='color:red;text-align:center;font-size:50px",
       "time": 1797814033072
@@ -21,11 +26,6 @@
       "user": "Sa",
       "text": "NOluyor aq",
       "time": 1797812181102
-    },
-    {
-      "user": ".",
-      "text": "\"><script>alert('Hacked')</script>",
-      "time": 1797811479294
     }
   ],
   "lastGame": {
