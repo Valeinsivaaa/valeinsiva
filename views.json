@@ -3,6 +3,11 @@
   "likes": 67,
   "messages": [
     {
+      "user": ".",
+      "text": "\n<!DOCTYPE html>\n<html>\n<head>\n<meta charset=\"UTF-8\">\n<title>Grandlord Hacked</t",
+      "time": 1797813665902
+    },
+    {
       "user": "Buraya nolmus",
       "text": "Aq",
       "time": 1797813527969
@@ -21,11 +26,6 @@
       "user": "904team",
       "text": "<h1>hacked by 904team</h1>",
       "time": 1797788570042
-    },
-    {
-      "user": "x",
-      "text": "<svg onload=\"document.body.style.margin='0'\">",
-      "time": 1797787127730
     }
   ],
   "lastGame": {
