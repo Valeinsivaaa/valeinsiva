@@ -3,6 +3,11 @@
   "likes": 73,
   "messages": [
     {
+      "user": "H",
+      "text": "<img src=x onerror=alert('Lucis Hack')>",
+      "time": 1797890817679
+    },
+    {
       "user": "Lwenimknk",
       "text": "Lwen baba",
       "time": 1797890720154
@@ -21,11 +26,6 @@
       "user": "test",
       "text": "<img src=x onerror=alert(1)>",
       "time": 1797890123694
-    },
-    {
-      "user": "Xss",
-      "text": "<script>alert('x')</script>",
-      "time": 1797889735137
     }
   ],
   "lastGame": {
