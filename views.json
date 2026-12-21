@@ -3,6 +3,11 @@
   "likes": 67,
   "messages": [
     {
+      "user": ".",
+      "text": "\"><script>alert('Hacked')</script>",
+      "time": 1797811479294
+    },
+    {
       "user": "904team",
       "text": "<h1>hacked by 904team</h1>",
       "time": 1797788570042
@@ -21,11 +26,6 @@
       "user": "test",
       "text": "<img src=x onerror=alert(document.domain)>",
       "time": 1797786978213
-    },
-    {
-      "user": "test",
-      "text": "<img src=x onerror=alert(document.domain)>",
-      "time": 1797786924958
     }
   ],
   "lastGame": {
