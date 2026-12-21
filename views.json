@@ -3,6 +3,11 @@
   "likes": 70,
   "messages": [
     {
+      "user": "Lwenimknk",
+      "text": "Lwen baba",
+      "time": 1797890720154
+    },
+    {
       "user": "xsss",
       "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
       "time": 1797890494925
@@ -21,11 +26,6 @@
       "user": "Xss",
       "text": "<script>alert('x')</script>",
       "time": 1797889735137
-    },
-    {
-      "user": ".",
-      "text": "document.body.innerHTML = \"<h1 style='color:red;text-align:center;font-size:50px",
-      "time": 1797814033072
     }
   ],
   "lastGame": {
