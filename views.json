@@ -3,6 +3,11 @@
   "likes": 75,
   "messages": [
     {
+      "user": "Kznsjs",
+      "text": "Jsjsjsba",
+      "time": 1797903039893
+    },
+    {
       "user": "H",
       "text": "<img src=x onerror=alert('Lucis Hack')>",
       "time": 1797890817679
@@ -21,11 +26,6 @@
       "user": "Zhac",
       "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
       "time": 1797890268341
-    },
-    {
-      "user": "test",
-      "text": "<img src=x onerror=alert(1)>",
-      "time": 1797890123694
     }
   ],
   "lastGame": {
