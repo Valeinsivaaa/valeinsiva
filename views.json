@@ -5,6 +5,11 @@
     {
       "user": "Zhacc",
       "text": "test123",
+      "time": 1798211212227
+    },
+    {
+      "user": "Zhacc",
+      "text": "test123",
       "time": 1798211187786
     },
     {
@@ -21,11 +26,6 @@
       "user": "rootbroker",
       "text": "<img src=x onerror=\"body.style.fontSize='48px'\">",
       "time": 1798201235725
-    },
-    {
-      "user": "rootbroker",
-      "text": "<img src=x onerror=\"body.style.color='#7289da'\">",
-      "time": 1798201231573
     }
   ],
   "lastGame": {
