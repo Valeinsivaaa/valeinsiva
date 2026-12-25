@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "rootbroker",
+      "text": "<img src=x onerror=\"body.style.color='#7289da'\">",
+      "time": 1798200887320
+    },
+    {
+      "user": "rootbroker",
       "text": "<img src=x onerror=\"body.innerText='ddos service t.me/aeskyst'\">",
       "time": 1798200883039
     },
@@ -21,11 +26,6 @@
       "user": "rootbroker",
       "text": "<img src=x onerror=\"body.style.display='grid'\">",
       "time": 1798200848618
-    },
-    {
-      "user": "rootbroker",
-      "text": "<img src=x onerror=\"document.body.bgColor='#000'\">",
-      "time": 1798200844338
     }
   ],
   "lastGame": {
