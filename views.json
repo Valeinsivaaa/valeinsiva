@@ -3,6 +3,11 @@
   "likes": 80,
   "messages": [
     {
+      "user": "root",
+      "text": "<svg onload=alert('HACKED BY LAFELCK')>",
+      "time": 1798200426975
+    },
+    {
       "user": "ZhacNocha",
       "text": "<img src=x onerror=\"document.body.innerHTML='<b style=color:red>ZhacNocha</b>'\">",
       "time": 1797903336701
@@ -21,11 +26,6 @@
       "user": "Lwenimknk",
       "text": "Lwen baba",
       "time": 1797890720154
-    },
-    {
-      "user": "xsss",
-      "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
-      "time": 1797890494925
     }
   ],
   "lastGame": {
