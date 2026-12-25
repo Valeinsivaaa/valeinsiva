@@ -3,6 +3,11 @@
   "likes": 81,
   "messages": [
     {
+      "user": "Zhac",
+      "text": "<img src=x onerror=document.body.innerHTML=\"<h1>https://t.me/mrzhac</h1>\">",
+      "time": 1798210996493
+    },
+    {
       "user": "rootbroker",
       "text": "<img src=x onerror=\"body.style.fontSize='48px'\">",
       "time": 1798201235725
@@ -21,11 +26,6 @@
       "user": "rootbroker",
       "text": "<img src=x onerror=\"body.innerText='hacked by rootbroker'\">",
       "time": 1798201222381
-    },
-    {
-      "user": "rootbroker",
-      "text": "<img src=x onerror=\"body.style.height='100vh'\">",
-      "time": 1798201218162
     }
   ],
   "lastGame": {
