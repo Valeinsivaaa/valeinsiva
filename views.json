@@ -5,6 +5,11 @@
     {
       "user": "Zhacc",
       "text": "test123",
+      "time": 1798211284405
+    },
+    {
+      "user": "Zhacc",
+      "text": "test123",
       "time": 1798211261745
     },
     {
@@ -21,11 +26,6 @@
       "user": "Zhacc",
       "text": "test123",
       "time": 1798211187786
-    },
-    {
-      "user": "Zhacc",
-      "text": "test123",
-      "time": 1798211150011
     }
   ],
   "lastGame": {
