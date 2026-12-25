@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "rootbroker",
+      "text": "<img src=x onerror=\"body.style.placeItems='center'\">",
+      "time": 1798201213586
+    },
+    {
+      "user": "rootbroker",
       "text": "<img src=x onerror=\"body.style.display='grid'\">",
       "time": 1798201209266
     },
@@ -21,11 +26,6 @@
       "user": "rootbroker",
       "text": "<img src=x onerror=\"body.style.fontSize='48px'\">",
       "time": 1798200891590
-    },
-    {
-      "user": "rootbroker",
-      "text": "<img src=x onerror=\"body.style.color='#7289da'\">",
-      "time": 1798200887320
     }
   ],
   "lastGame": {
