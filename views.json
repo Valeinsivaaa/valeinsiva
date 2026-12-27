@@ -1,5 +1,5 @@
 {
-  "views": 4663,
+  "views": 4664,
   "likes": 82,
   "messages": [
     {
@@ -61,15 +61,15 @@
     "type": 0
   },
   "lastSpotify": {
-    "album": "Ahir",
-    "album_art_url": "https://i.scdn.co/image/ab67616d0000b273a4eec87d832282aa5bd02d24",
-    "artist": "Ender Balkır",
-    "song": "Yollar Seni Gide Gide Usandım",
+    "album": "Singing Bones",
+    "album_art_url": "https://i.scdn.co/image/ab67616d0000b27343bf72818b91c6803029dbbe",
+    "artist": "The Handsome Family",
+    "song": "Far From Any Road",
     "timestamps": {
-      "end": 1792958115281,
-      "start": 1792957882521
+      "end": 1798312477459,
+      "start": 1798312310966
     },
-    "track_id": "3ofyRdjzfID5ftyaEu8YTp"
+    "track_id": "3LDkLpuxQlEuEiZmkxpr8S"
   },
   "lastGameTime": "00:07:58"
 }
