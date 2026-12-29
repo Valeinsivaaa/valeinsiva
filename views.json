@@ -1,5 +1,5 @@
 {
-  "views": 4684,
+  "views": 4685,
   "likes": 83,
   "messages": [
     {
@@ -57,7 +57,7 @@
       },
       "loaded": true
     },
-    "created_at": 1798537892586,
+    "created_at": 1798561423302,
     "flags": 192,
     "id": "a9e6bb2ccac2bb89",
     "name": "Grand Theft Auto VI",
@@ -65,20 +65,20 @@
     "platform": "ps5",
     "session_id": "playstation:877946035408891945",
     "timestamps": {
-      "start": 1798537892586
+      "start": 1798561423302
     },
     "type": 0
   },
   "lastSpotify": {
-    "album": "Singing Bones",
-    "album_art_url": "https://i.scdn.co/image/ab67616d0000b27343bf72818b91c6803029dbbe",
-    "artist": "The Handsome Family",
-    "song": "Far From Any Road",
+    "album": "Sende Anlarsın",
+    "album_art_url": "https://i.scdn.co/image/ab67616d0000b273966f5b579ba9603e54c2d4df",
+    "artist": "Mustafa Taş",
+    "song": "Sende Anlarsın",
     "timestamps": {
-      "end": 1798312477459,
-      "start": 1798312310966
+      "end": 1798574710085,
+      "start": 1798574428188
     },
-    "track_id": "3LDkLpuxQlEuEiZmkxpr8S"
+    "track_id": "1jii9hmAgI1bBFslLbUQfB"
   },
-  "lastGameTime": "00:30:52"
+  "lastGameTime": "00:39:00"
 }
